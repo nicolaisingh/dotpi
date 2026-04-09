@@ -1,0 +1,88 @@
+{
+  "providers": {
+    "deepseek": {
+      "api": "openai-completions",
+      "apiKey": "!pass LLM/DeepSeek/apikey",
+      "baseUrl": "https://api.deepseek.com",
+      "models": [
+        {
+          "contextWindow": 64000,
+          "id": "deepseek-chat",
+          "name": "DeepSeek V3"
+        },
+        {
+          "contextWindow": 64000,
+          "id": "deepseek-reasoner",
+          "name": "DeepSeek R1",
+          "reasoning": true
+        }
+      ]
+    },
+    "ollama": {
+      "api": "openai-completions",
+      "apiKey": "_",
+      "baseUrl": "http://localhost:11434/v1",
+      "models": [
+        {
+          "compat": {
+            "reasoningEffortMap": {
+              "high": "high",
+              "low": "low",
+              "medium": "medium",
+              "minimal": "low",
+              "off": "none"
+            }
+          },
+          "contextWindow": 204800,
+          "id": "minimax-m2.7:cloud",
+          "name": "MiniMax M2.7 (Cloud)",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 262144,
+          "id": "kimi-k2.5:cloud",
+          "name": "Kimi K2.5 (Cloud)",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 202752,
+          "id": "glm-5:cloud",
+          "name": "GLM-5 (Cloud)",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 32768,
+          "id": "lfm2:latest",
+          "name": "LFM2"
+        },
+        {
+          "contextWindow": 262144,
+          "id": "gemma4:26b",
+          "name": "Gemma4 26B",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 262144,
+          "id": "qwen3-coder:latest",
+          "name": "Qwen3 Coder"
+        },
+        {
+          "contextWindow": 163840,
+          "id": "deepseek-coder-v2:16b",
+          "name": "DeepSeek Coder V2 16B"
+        },
+        {
+          "contextWindow": 202752,
+          "id": "glm-4.7-flash:latest",
+          "name": "GLM-4.7 Flash",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 131072,
+          "id": "translategemma:12b",
+          "name": "TranslateGemma 12B"
+        }
+      ]
+    }
+  }
+}
